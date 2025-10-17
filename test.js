@@ -3,31 +3,25 @@ let a = parseInt(prompt("entrer le premiere nombre : "))
 let b = parseInt(prompt("entrer le deuxieme nombre : "))
 let historique = [];
 function Addition(){
-let a = parseInt(prompt("entrer le premiere nombre : "))
-let b = parseInt(prompt("entrer le deuxieme nombre : "))
+
     return a+b;
 }
 function Soustraction(){
-let a = parseInt(prompt("entrer le premiere nombre : "))
-let b = parseInt(prompt("entrer le deuxieme nombre : "))
+
     return a-b;
 } 
 function Multiplication(){
-let a = parseInt(prompt("entrer le premiere nombre : "))
-let b = parseInt(prompt("entrer le deuxieme nombre : "))
     return a*b;
 } 
 function Division(){
-let a = parseInt(prompt("entrer le premiere nombre : "))
-let b = parseInt(prompt("entrer le deuxieme nombre : "))
+
     return a/b;
     }
     
 
     function Puissance(){
         
-let a = parseInt(prompt("entrer le premiere nombre : "))
-let b = parseInt(prompt("entrer le deuxieme nombre : "))
+
         let s = 1;
         for(i=0 ; i<b ; i++){
            s*=a
@@ -62,8 +56,11 @@ let b = parseInt(prompt("entrer le deuxieme nombre : "))
          console.log("6. La Racinecarrée : " )
          console.log("7. Factorielle : " ) 
         }
+        
+    function calculatrice(){
         affichage()
-    let z = parseInt(prompt("enter l'operateur :  "));
+         let z = parseInt(prompt("enter l'operateur :  "));
+        
 switch (z) {
   case (1):
   resultat = Addition();
@@ -106,9 +103,18 @@ switch (z) {
   console.log("la Factorielle est : "+ resultat);
       historique.push(resultat)
     break;
- 
+  
+     
   default:
     console.log("entrer un operateur valide");
                   
       } 
-      console.log(historique)
+     
+      console.log(historique) 
+    } 
+
+
+   
+    {
+      calculatrice();  
+    }
